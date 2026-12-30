@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/RamanKumar123321/Leetcode_Solutions/tree/master/0005-longest-palindromic-substring) |
 | [0013-roman-to-integer](https://github.com/RamanKumar123321/Leetcode_Solutions/tree/master/0013-roman-to-integer) |
 | [0022-generate-parentheses](https://github.com/RamanKumar123321/Leetcode_Solutions/tree/master/0022-generate-parentheses) |
 | [0771-jewels-and-stones](https://github.com/RamanKumar123321/Leetcode_Solutions/tree/master/0771-jewels-and-stones) |
@@ -88,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/RamanKumar123321/Leetcode_Solutions/tree/master/0005-longest-palindromic-substring) |
 | [0141-linked-list-cycle](https://github.com/RamanKumar123321/Leetcode_Solutions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/RamanKumar123321/Leetcode_Solutions/tree/master/0142-linked-list-cycle-ii) |
 | [0876-middle-of-the-linked-list](https://github.com/RamanKumar123321/Leetcode_Solutions/tree/master/0876-middle-of-the-linked-list) |
@@ -103,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/RamanKumar123321/Leetcode_Solutions/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/RamanKumar123321/Leetcode_Solutions/tree/master/0022-generate-parentheses) |
 | [0509-fibonacci-number](https://github.com/RamanKumar123321/Leetcode_Solutions/tree/master/0509-fibonacci-number) |
 | [0746-min-cost-climbing-stairs](https://github.com/RamanKumar123321/Leetcode_Solutions/tree/master/0746-min-cost-climbing-stairs) |
@@ -160,4 +163,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0365-water-and-jug-problem](https://github.com/RamanKumar123321/Leetcode_Solutions/tree/master/0365-water-and-jug-problem) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/RamanKumar123321/Leetcode_Solutions/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
